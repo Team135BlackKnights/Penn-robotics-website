@@ -465,6 +465,12 @@ button {
         display: flex;
         align-items: center;
         padding: 1rem;
+
+        img {
+          width: 100%;
+          height: 180px;
+          object-fit: contain;
+        }
       }
 
       // .swiper-button-prev,
@@ -488,9 +494,25 @@ button {
     width: 86vw;
     margin: 0 auto;
 
+    > a,
+    > img {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 120px;
+      width: 120px;
+      height: 90px;
+    }
+
     img {
-      width: 100px;
-      height: auto;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    > img {
+      width: 120px;
+      height: 90px;
     }
   }
 }
